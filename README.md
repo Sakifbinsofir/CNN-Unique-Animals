@@ -57,3 +57,6 @@ Each notebook's first code cell installs anything missing (TensorFlow, OpenCV, s
 Or install manually with `pip install -r requirements.txt`.
 
 `aug/` is not uploaded because notebook 1 regenerates it. All paths are relative, so the project runs from this folder on any computer.
+
+## Results
+Trained binary CNN; see the results folder for accuracy and loss plots.
